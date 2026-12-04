@@ -35,7 +35,7 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Pushed to <span class="badge">main</span></span>
-                        <span class="time">yesterday</span>
+                        <span class="time">2d ago</span>
                     </div>
                     <div class="repo-link">in vishnunandan555/examer</div>
                     <div class="diff">pushed updates to main</div>
@@ -46,7 +46,7 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Pushed to <span class="badge">onboarding-theme-assets</span></span>
-                        <span class="time">3d ago</span>
+                        <span class="time">4d ago</span>
                     </div>
                     <div class="repo-link">in vishnunandan555/Zplit</div>
                     <div class="diff">pushed updates to onboarding-theme-assets</div>
@@ -57,7 +57,7 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Commented on issue</span>
-                        <span class="time">3d ago</span>
+                        <span class="time">4d ago</span>
                     </div>
                     <div class="repo-link">in StabilityNexus/Zplit</div>
                     <div class="diff">fix(website): update website favicon and icons wi...</div>
@@ -68,7 +68,7 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Commented on issue</span>
-                        <span class="time">3d ago</span>
+                        <span class="time">4d ago</span>
                     </div>
                     <div class="repo-link">in StabilityNexus/Zplit</div>
                     <div class="diff">feat(onboarding): decouple slide theming and upgr...</div>
