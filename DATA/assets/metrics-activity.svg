@@ -31,11 +31,22 @@
             </h2>
 
             <div class="activity-item">
+                <svg class="activity-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="#3dff74"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+                <div class="activity-content">
+                    <div>
+                        <span class="action">Starred repository</span>
+                        <span class="time">20h ago</span>
+                    </div>
+                    <div class="repo-link">in danluu/post-mortems</div>
+                    <div class="diff">starred danluu/post-mortems</div>
+                </div>
+            </div>
+            <div class="activity-item">
                 <svg class="activity-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="#3dff74"><path fill-rule="evenodd" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
                 <div class="activity-content">
                     <div>
                         <span class="action">Pushed to <span class="badge">main</span></span>
-                        <span class="time">3d ago</span>
+                        <span class="time">4d ago</span>
                     </div>
                     <div class="repo-link">in vishnunandan555/examer</div>
                     <div class="diff">pushed updates to main</div>
@@ -46,7 +57,7 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Pushed to <span class="badge">onboarding-theme-assets</span></span>
-                        <span class="time">5d ago</span>
+                        <span class="time">6d ago</span>
                     </div>
                     <div class="repo-link">in vishnunandan555/Zplit</div>
                     <div class="diff">pushed updates to onboarding-theme-assets</div>
@@ -57,21 +68,10 @@
                 <div class="activity-content">
                     <div>
                         <span class="action">Commented on issue</span>
-                        <span class="time">5d ago</span>
+                        <span class="time">6d ago</span>
                     </div>
                     <div class="repo-link">in StabilityNexus/Zplit</div>
                     <div class="diff">fix(website): update website favicon and icons wi...</div>
-                </div>
-            </div>
-            <div class="activity-item">
-                <svg class="activity-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="#8b949e"><path fill-rule="evenodd" d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/></svg>
-                <div class="activity-content">
-                    <div>
-                        <span class="action">Commented on issue</span>
-                        <span class="time">5d ago</span>
-                    </div>
-                    <div class="repo-link">in StabilityNexus/Zplit</div>
-                    <div class="diff">feat(onboarding): decouple slide theming and upgr...</div>
                 </div>
             </div>
         </div>
