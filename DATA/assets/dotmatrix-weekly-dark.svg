@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 -10 450 219" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Weekly rhythm</title>
-<desc id="desc">Contributions per weekday over the last 12 months: Mon 117, Tue 153, Wed 103, Thu 194, Fri 214, Sat 217, Sun 176. Busiest: Sat. Quietest: Wed. On weekdays: 67%.</desc>
+<desc id="desc">Contributions per weekday over the last 12 months: Mon 118, Tue 153, Wed 103, Thu 194, Fri 214, Sat 217, Sun 176. Busiest: Sat. Quietest: Wed. On weekdays: 67%.</desc>
 <style>
   .ws0 { animation: ws0 14.4s 1.15s infinite; }
   @keyframes ws0 { 0.000% { opacity: 1; transform: translateY(0px); } 25.000% { opacity: 1; transform: translateY(0px); animation-timing-function: steps(46); } 29.167% { opacity: 1; transform: translateY(-138px); } 29.174% { opacity: 0; transform: translateY(0); } 100.000% { opacity: 0; transform: translateY(0); } }
