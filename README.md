@@ -14,7 +14,7 @@
 <!-- RECENT_CONTRIBUTIONS:START -->
 | Item | Repository | Contribution | Created Date | Last Updated |
 | :---: | :--- | :--- | :---: | :---: |
-| <img src="./DATA/assets/badges/item-pr-open.svg" alt="Open PR" width="18" height="18" /> | [**StabilityNexus/Zplit**](https://github.com/StabilityNexus/Zplit) | [#74 fix(website): update website favicon and icons with offic...](https://github.com/StabilityNexus/Zplit/pull/74) | Nov 15, 2026 | Nov 29, 2026 |
+| <img src="./DATA/assets/badges/item-pr-open.svg" alt="Open PR" width="18" height="18" /> | [**StabilityNexus/Zplit**](https://github.com/StabilityNexus/Zplit) | [#74 fix(website): update website favicon and icons with offic...](https://github.com/StabilityNexus/Zplit/pull/74) | Nov 15, 2026 | Dec 15, 2026 |
 | <img src="./DATA/assets/badges/item-pr-draft.svg" alt="Draft PR" width="18" height="18" /> | [**StabilityNexus/Zplit**](https://github.com/StabilityNexus/Zplit) | [#76 feat(onboarding): decouple slide theming and upgrade high...](https://github.com/StabilityNexus/Zplit/pull/76) | Nov 16, 2026 | Nov 29, 2026 |
 | <img src="./DATA/assets/badges/item-pr-open.svg" alt="Open PR" width="18" height="18" /> | [**StabilityNexus/.github**](https://github.com/StabilityNexus/.github) | [#9 Fix link to AI Usage Policy in PR template](https://github.com/StabilityNexus/.github/pull/9) | Nov 25, 2026 | Nov 25, 2026 |
 | <img src="./DATA/assets/badges/item-pr-open.svg" alt="Open PR" width="18" height="18" /> | [**AOSSIE-Org/Info**](https://github.com/AOSSIE-Org/Info) | [#83 fix: resolve broken links across docs and corrected typos](https://github.com/AOSSIE-Org/Info/pull/83) | Nov 25, 2026 | Nov 25, 2026 |
